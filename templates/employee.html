@@ -1,0 +1,18 @@
+<h2>Employee Dashboard</h2>
+
+<button onclick="start()">Start</button>
+<button onclick="stop()">Stop</button>
+
+<script>
+function start() {
+    fetch('/start')
+    .then(res => res.text())
+    .then(data => alert(data));
+}
+
+function stop() {
+    fetch('/stop')
+    .then(res => res.text())
+    .then(data => alert(data));
+}
+</script>
